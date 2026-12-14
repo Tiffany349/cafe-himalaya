@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Cafe Himalaya
 
-## Getting Started
+A web application developed with Next.js and React, featuring a modern frontend architecture and responsive styling with Tailwind CSS.
 
-First, run the development server:
+## About the Project
+
+Cafe Himalaya is a web development project built to create a web experience for a café. It uses modern frontend technologies to structure and style the application, providing a foundation for an attractive and user-friendly interface.
+
+## Technologies & Tools
+
+- **Next.js 16 — React Framework**
+- **React 19 — UI Development**
+- **JavaScript — Programming Language**
+- **Tailwind CSS 4 — Styling Framework**
+- **HTML5 — Web Structure**
+- **CSS — Web Styling**
+- **Node.js — Runtime Environment**
+- **npm — Package Management**
+- **ESLint — Code Quality**
+- **Git & GitHub — Version Control**
+
+## Installation and Setup
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Tiffany349/cafe-himalaya.git
+cd cafe-himalaya
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 4. Open the application
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Visit:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`http://localhost:3000`
 
-## Learn More
+## Available Scripts
 
-To learn more about Next.js, take a look at the following resources:
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the application |
+| `npm run start` | Run the production server |
+| `npm run lint` | Check code quality |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```text
+cafe-himalaya/
+├── public/
+├── src/
+├── package.json
+├── next.config.mjs
+├── tailwind.config.js
+└── README.md
+```
 
-## Deploy on Vercel
+## Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Tiffany Benitez**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+GitHub: [@Tiffany349](https://github.com/Tiffany349)
